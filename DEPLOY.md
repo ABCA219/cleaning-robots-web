@@ -8,7 +8,7 @@ deployment. A Python backend and external API are unnecessary.
 1. Set **Settings → Pages → Source** to **GitHub Actions**.
 2. Optionally set the Actions repository variable `GYM_REPOSITORY_URL` to
    display the Gym source link in the viewer footer.
-3. Run **Deploy GitHub Pages** on the destination repository's `main` branch.
+3. Push frontend changes to `main` or run **Deploy GitHub Pages** manually.
    The workflow derives the asset base path from Pages.
 
 For a local build with a repository subpath, run from `frontend/`:

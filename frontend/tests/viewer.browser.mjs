@@ -65,7 +65,7 @@ try {
       await page.screenshot({ path: join(screenshots, `replay-single-${size}-${id}.png`), fullPage: true });
     }
     assert.equal(await view.locator(".controller-status strong").innerText(), "Random policy");
-    assert.match(await view.locator(".controller-status small").innerText(), /Moves only/);
+    assert.match(await view.locator(".controller-status small").innerText(), /seven actions/);
     await algorithm.selectOption("ppo");
   }
   await algorithm.selectOption("sac");

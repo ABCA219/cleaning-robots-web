@@ -11,9 +11,9 @@ export default function App() {
       <summary>PPO 14×14 replay GIF with Trace</summary>
       <img
         src={`${import.meta.env.BASE_URL}previews/ppo-14-trace.gif`}
-        alt="PPO at the 20M checkpoint, seed 8, showing its recent moves on the 14×14 grid"
-        width="960"
-        height="1042"
+        alt="PPO at the 40M checkpoint, seed 6, showing its recent moves on the 14×14 grid"
+        width="1024"
+        height="955"
         loading="lazy"
       />
     </details>

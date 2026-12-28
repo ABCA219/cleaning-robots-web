@@ -2,11 +2,11 @@
 
 ![PPO replay on the 14×14 grid with the recent-move trace](frontend/public/previews/ppo-14-trace.gif)
 
-*PPO at the 20M checkpoint, training seed 8. Trace shows recent moves during the accelerated episode.*
+*PPO at the 40M checkpoint, training seed 6. Trace shows recent moves during the accelerated episode.*
 
 A browser viewer for recorded episodes from the `CleaningRobots-v0`
 Gymnasium benchmark. View one controller at a time or compare PPO, TRPO,
-A2C, DQN, SAC, and a movement-only random walk on the same grid.
+A2C, DQN, SAC, and a uniform random policy on the same grid.
 
 ## Use the viewer
 
