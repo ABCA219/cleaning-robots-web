@@ -68,7 +68,7 @@ function SingleRun({ replay, step, animate, rate, trail }) {
       <div className="observation-key"><span className="dashed-key" /><div><strong>Local observation (3 × 3)</strong><p>Robot cell + 8 neighbors</p><p>Outside-grid neighbors: blocked</p><p>Faded dirt: less than level 1</p></div></div>
     </div>
     <RunPanel status={status} battery={state.battery} capacity={state.battery_capacity} cards={cards} atDock={state.robot_pos.join() === state.dock.join()}
-      controller={`${NAMES[run.algo]} policy`} note={random ? "Picks all seven actions with equal probability" : `Trained checkpoint ${run.checkpoint} · seed ${run.seed}`} />
+      controller={`${NAMES[run.algo]} policy`} note={random ? "Picks all seven actions with equal probability" : `Trained checkpoint ${run.checkpoint}`} />
   </div>;
 }
 
@@ -82,7 +82,7 @@ function CompareCard({ replay, step, animate, rate, trail, grip, dragClass }) {
         <button className="card-drag-handle" type="button" aria-label={`Move ${NAMES[run.algo]} grid`} {...grip}>⠿</button>
         <h2>{NAMES[run.algo]}</h2>
       </div>
-      <span className="replay-source">{run.algo === "random" ? "uniform actions" : `${run.checkpoint} steps · seed ${run.seed}`}</span>
+      <span className="replay-source">{run.algo === "random" ? "uniform actions" : `${run.checkpoint} steps`}</span>
     </header>
     <Board replay={replay} state={state} animate={animate} rate={rate} className="replay-board" />
     <StatusCards cards={[action, position, ranOut, left, battery, episodeReturn]} />
@@ -227,7 +227,7 @@ export default function ReplayView() {
       <span className="replay-step">Step {step.toLocaleString("en-US")} / {total.toLocaleString("en-US")}</span>
       <button className="trace-toggle" aria-pressed={trace} onClick={() => setTrace((on) => !on)}>Trace: {trace ? "On" : "Off"}</button>
     </div>
-    <p className="benchmark-description">One recorded episode per controller on the same initial map. Learned policies use selected training seeds. The random policy picks each of the seven actions with equal probability.</p>
+    <p className="benchmark-description">One recorded episode per controller on the same initial map. The random policy picks each of the seven actions with equal probability.</p>
     {error && <p className="viewer-error" role="alert">{error} <button onClick={() => setAttempt((n) => n + 1)}>Retry</button></p>}
     {!current && !error && <p role="status">Loading {grid}×{grid} episodes…</p>}
     {!multiGrid && single && <SingleRun key={`${grid}-${algorithm}`} replay={single} step={step} animate={animate} rate={rate} trail={trail} />}

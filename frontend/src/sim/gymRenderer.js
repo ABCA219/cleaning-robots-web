@@ -350,7 +350,7 @@ const sameCell = (a, b) => Array.isArray(a) && Array.isArray(b) && a[0] === b[0]
 export const BOARD_MARGIN = 24;
 
 // The nine local status features (the robot cell first), as in the gym.
-const LOCAL_OFFSETS = [[0, 0], [-1, 0], [0, 1], [1, 0], [0, -1], [-1, -1], [-1, 1], [1, 1], [1, -1]];
+export const LOCAL_OFFSETS = [[0, 0], [-1, 0], [0, 1], [1, 0], [0, -1], [-1, -1], [-1, 1], [1, 1], [1, -1]];
 
 export function boardSize(state) {
   const rows = state.grid.length;

@@ -43,6 +43,7 @@ jobs:
           mkdir -p pages-site
           cp frontend/dist/index.html pages-site/index.html
           cp frontend/dist/index.html pages-site/404.html
+          cp frontend/dist/train_policy.py pages-site/
           cp -R frontend/dist/assets frontend/dist/replays frontend/dist/previews pages-site/
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -21,6 +21,13 @@ body:has(.tk-viewer) { background: #f6f7f9; }
 .custom-preview .status-cards { gap: 8px; margin: 12px 0; }
 .custom-preview .tk-board { max-height: 580px; }
 .custom-editor .viewer-error { color: #b91c1c; overflow-wrap: anywhere; white-space: pre-wrap; }
+.custom-guide { margin-top: 12px; border-top: 1px solid #d6deea; padding-top: 12px; }
+.custom-guide summary { color: #245da5; font-weight: 600; cursor: pointer; }
+.custom-guide ol { padding-left: 20px; line-height: 1.6; }
+.custom-guide pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px; background: #e9eef5; border-radius: 4px; font: 13px/1.6 Consolas, monospace; }
+.custom-guide a { color: #245da5; text-decoration: underline; }
+.custom-preview .settings-hint { line-height: 1.5; margin: 8px 0 12px; }
+.custom-preview .viewer-error { overflow-wrap: anywhere; }
 @media (max-width: 800px) { .custom-env { grid-template-columns: minmax(0, 1fr); } }
 .policy-loading { color: #647084; font-size: 13px; }
 .tk-viewer.is-benchmark { max-width: 1440px; }

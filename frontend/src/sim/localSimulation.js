@@ -50,7 +50,7 @@ export function validateLayout(rows, cols, dock, obstacles) {
   if (reached.size !== rows * cols - blocked.size) throw new Error("Every free cell must be reachable from the dock.");
 }
 
-function randomLayout(rows, cols, dock, count, random) {
+export function randomLayout(rows, cols, dock, count, random) {
   integer(count, 0, rows * cols - 1, "Obstacles");
   // As in the gym (utils/layouts.random_layout): try direct random subsets
   // first, then grow a connected free region for dense maps.
